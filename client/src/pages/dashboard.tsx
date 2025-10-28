@@ -27,6 +27,7 @@ import {
 } from "chart.js";
 import { Bar, Doughnut } from "react-chartjs-2";
 import type { Product } from "@shared/schema";
+import { getChartColors } from "@/lib/utils";
 
 ChartJS.register(
   CategoryScale,
@@ -90,19 +91,15 @@ export default function Dashboard() {
     return acc;
   }, {} as Record<string, number>);
 
+  
+
   const categoryData = {
     labels: Object.keys(categoryCount),
     datasets: [
       {
         label: "Products by Category",
         data: Object.values(categoryCount),
-        backgroundColor: [
-          "hsl(var(--chart-1))",
-          "hsl(var(--chart-2))",
-          "hsl(var(--chart-3))",
-          "hsl(var(--chart-4))",
-          "hsl(var(--chart-5))",
-        ],
+        backgroundColor: getChartColors(),
         borderWidth: 0,
       },
     ],
@@ -118,7 +115,7 @@ export default function Dashboard() {
             .filter((p) => p.category === category)
             .reduce((sum, p) => sum + p.stock, 0)
         ),
-        backgroundColor: "hsl(var(--primary))",
+        backgroundColor: getChartColors(),
         borderRadius: 6,
       },
     ],
@@ -144,7 +141,10 @@ export default function Dashboard() {
             <Package className="h-5 w-5 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-3xl font-bold" data-testid="text-total-products">
+            <div
+              className="text-3xl font-bold"
+              data-testid="text-total-products"
+            >
               {totalProducts}
             </div>
             <p className="text-xs text-muted-foreground mt-1">
@@ -238,7 +238,9 @@ export default function Dashboard() {
               />
             ) : (
               <div className="flex items-center justify-center h-full">
-                <p className="text-muted-foreground text-sm">No data available</p>
+                <p className="text-muted-foreground text-sm">
+                  No data available
+                </p>
               </div>
             )}
           </CardContent>
@@ -302,7 +304,8 @@ export default function Dashboard() {
                   <div className="flex-1">
                     <p className="font-medium text-sm">Low Stock Alert</p>
                     <p className="text-xs text-muted-foreground mt-1">
-                      {lowStockProducts.length} products are running low on stock
+                      {lowStockProducts.length} products are running low on
+                      stock
                     </p>
                   </div>
                 </div>

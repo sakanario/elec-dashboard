@@ -4,15 +4,15 @@
 
 /* LIGHT MODE */
 :root {
-  --button-outline: rgba(0,0,0, .10);
-  --badge-outline: rgba(0,0,0, .05);
+  --button-outline: rgba(0, 0, 0, 0.1);
+  --badge-outline: rgba(0, 0, 0, 0.05);
 
   /* Automatic computation of border around primary / danger buttons */
   --opaque-button-border-intensity: -8; /* In terms of percentages */
 
   /* Backgrounds applied on top of other backgrounds when hovered/active */
-  --elevate-1: rgba(0,0,0, .03);
-  --elevate-2: rgba(0,0,0, .08);
+  --elevate-1: rgba(0, 0, 0, 0.03);
+  --elevate-2: rgba(0, 0, 0, 0.08);
 
   --background: 0 0% 100%;
 
@@ -70,23 +70,35 @@
 
   --input: 240 6% 75%;
   --ring: 217 91% 35%;
-  --chart-1: 217 91% 35%;
-  --chart-2: 271 81% 48%;
-  --chart-3: 197 92% 37%;
-  --chart-4: 43 96% 42%;
-  --chart-5: 27 87% 50%;
 
-  --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --chart-1: 217 91% 35%; /* biru */
+  --chart-2: 271 81% 48%; /* ungu */
+  --chart-3: 197 92% 37%; /* toska */
+  --chart-4: 43 96% 42%; /* kuning */
+  --chart-5: 27 87% 50%; /* oranye */
+  --chart-6: 150 80% 45%; /* hijau segar */
+  --chart-7: 333 70% 60%; /* pink magenta */
+  --chart-8: 185 85% 50%; /* biru muda */
+  --chart-9: 310 75% 65%; /* ungu muda */
+  --chart-10: 10 85% 60%; /* merah coral */
+
+  --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
   --font-serif: Georgia, serif;
   --font-mono: "SF Mono", Menlo, Monaco, "Courier New", monospace;
-  --radius: .5rem;
+  --radius: 0.5rem;
   --shadow-2xs: 0px 1px 2px 0px hsl(240 6% 10% / 0.05);
   --shadow-xs: 0px 1px 3px 0px hsl(240 6% 10% / 0.1);
-  --shadow-sm: 0px 1px 2px 0px hsl(240 6% 10% / 0.05), 0px 1px 3px -1px hsl(240 6% 10% / 0.1);
-  --shadow: 0px 2px 4px -1px hsl(240 6% 10% / 0.06), 0px 4px 6px -1px hsl(240 6% 10% / 0.1);
-  --shadow-md: 0px 4px 6px -1px hsl(240 6% 10% / 0.1), 0px 2px 4px -2px hsl(240 6% 10% / 0.1);
-  --shadow-lg: 0px 10px 15px -3px hsl(240 6% 10% / 0.1), 0px 4px 6px -4px hsl(240 6% 10% / 0.1);
-  --shadow-xl: 0px 20px 25px -5px hsl(240 6% 10% / 0.1), 0px 8px 10px -6px hsl(240 6% 10% / 0.1);
+  --shadow-sm: 0px 1px 2px 0px hsl(240 6% 10% / 0.05),
+    0px 1px 3px -1px hsl(240 6% 10% / 0.1);
+  --shadow: 0px 2px 4px -1px hsl(240 6% 10% / 0.06),
+    0px 4px 6px -1px hsl(240 6% 10% / 0.1);
+  --shadow-md: 0px 4px 6px -1px hsl(240 6% 10% / 0.1),
+    0px 2px 4px -2px hsl(240 6% 10% / 0.1);
+  --shadow-lg: 0px 10px 15px -3px hsl(240 6% 10% / 0.1),
+    0px 4px 6px -4px hsl(240 6% 10% / 0.1);
+  --shadow-xl: 0px 20px 25px -5px hsl(240 6% 10% / 0.1),
+    0px 8px 10px -6px hsl(240 6% 10% / 0.1);
   --shadow-2xl: 0px 25px 50px -12px hsl(240 6% 10% / 0.25);
   --tracking-normal: 0em;
   --spacing: 0.25rem;
@@ -95,42 +107,63 @@
 
   /* Fallback for older browsers */
   --sidebar-primary-border: hsl(var(--sidebar-primary));
-  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --sidebar-primary-border: hsl(
+    from hsl(var(--sidebar-primary)) h s
+      calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
 
   /* Fallback for older browsers */
   --sidebar-accent-border: hsl(var(--sidebar-accent));
-  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --sidebar-accent-border: hsl(
+    from hsl(var(--sidebar-accent)) h s
+      calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
 
   /* Fallback for older browsers */
   --primary-border: hsl(var(--primary));
-  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --primary-border: hsl(
+    from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) /
+      alpha
+  );
 
   /* Fallback for older browsers */
   --secondary-border: hsl(var(--secondary));
-  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --secondary-border: hsl(
+    from hsl(var(--secondary)) h s
+      calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
 
   /* Fallback for older browsers */
   --muted-border: hsl(var(--muted));
-  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --muted-border: hsl(
+    from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) /
+      alpha
+  );
 
   /* Fallback for older browsers */
   --accent-border: hsl(var(--accent));
-  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --accent-border: hsl(
+    from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) /
+      alpha
+  );
 
   /* Fallback for older browsers */
   --destructive-border: hsl(var(--destructive));
-  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --destructive-border: hsl(
+    from hsl(var(--destructive)) h s
+      calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
 }
 
 .dark {
-  --button-outline: rgba(255,255,255, .10);
-  --badge-outline: rgba(255,255,255, .05);
+  --button-outline: rgba(255, 255, 255, 0.1);
+  --badge-outline: rgba(255, 255, 255, 0.05);
 
-  --opaque-button-border-intensity: 9;  /* In terms of percentages */
+  --opaque-button-border-intensity: 9; /* In terms of percentages */
 
   /* Backgrounds applied on top of other backgrounds when hovered/active */
-  --elevate-1: rgba(255,255,255, .04);
-  --elevate-2: rgba(255,255,255, .09);
+  --elevate-1: rgba(255, 255, 255, 0.04);
+  --elevate-2: rgba(255, 255, 255, 0.09);
 
   --background: 240 6% 8%;
 
@@ -188,21 +221,31 @@
 
   --input: 240 5% 30%;
   --ring: 217 91% 45%;
-  --chart-1: 217 91% 55%;
-  --chart-2: 271 81% 65%;
-  --chart-3: 197 92% 55%;
-  --chart-4: 43 96% 58%;
-  --chart-5: 27 87% 62%;
+
+  --chart-1: 217 91% 55%; /* biru */
+  --chart-2: 271 81% 65%; /* ungu */
+  --chart-3: 197 92% 55%; /* toska */
+  --chart-4: 43 96% 58%; /* kuning */
+  --chart-5: 27 87% 62%; /* oranye */
+  --chart-6: 150 80% 55%; /* hijau segar */
+  --chart-7: 333 70% 70%; /* pink magenta */
+  --chart-8: 185 85% 60%; /* biru muda */
+  --chart-9: 310 75% 75%; /* ungu muda */
+  --chart-10: 10 85% 70%; /* merah coral */
 
   --shadow-2xs: 0px 1px 2px 0px hsl(240 6% 0% / 0.3);
   --shadow-xs: 0px 1px 3px 0px hsl(240 6% 0% / 0.4);
-  --shadow-sm: 0px 1px 2px 0px hsl(240 6% 0% / 0.3), 0px 1px 3px -1px hsl(240 6% 0% / 0.4);
-  --shadow: 0px 2px 4px -1px hsl(240 6% 0% / 0.36), 0px 4px 6px -1px hsl(240 6% 0% / 0.4);
-  --shadow-md: 0px 4px 6px -1px hsl(240 6% 0% / 0.4), 0px 2px 4px -2px hsl(240 6% 0% / 0.4);
-  --shadow-lg: 0px 10px 15px -3px hsl(240 6% 0% / 0.4), 0px 4px 6px -4px hsl(240 6% 0% / 0.4);
-  --shadow-xl: 0px 20px 25px -5px hsl(240 6% 0% / 0.4), 0px 8px 10px -6px hsl(240 6% 0% / 0.4);
+  --shadow-sm: 0px 1px 2px 0px hsl(240 6% 0% / 0.3),
+    0px 1px 3px -1px hsl(240 6% 0% / 0.4);
+  --shadow: 0px 2px 4px -1px hsl(240 6% 0% / 0.36),
+    0px 4px 6px -1px hsl(240 6% 0% / 0.4);
+  --shadow-md: 0px 4px 6px -1px hsl(240 6% 0% / 0.4),
+    0px 2px 4px -2px hsl(240 6% 0% / 0.4);
+  --shadow-lg: 0px 10px 15px -3px hsl(240 6% 0% / 0.4),
+    0px 4px 6px -4px hsl(240 6% 0% / 0.4);
+  --shadow-xl: 0px 20px 25px -5px hsl(240 6% 0% / 0.4),
+    0px 8px 10px -6px hsl(240 6% 0% / 0.4);
   --shadow-2xl: 0px 25px 50px -12px hsl(240 6% 0% / 0.5);
-
 }
 
 @layer base {
@@ -236,7 +279,6 @@
  * need to be distinguished from eachother visually.
  */
 @layer utilities {
-
   /* Hide ugly search cancel button in Chrome until we can style it properly */
   input[type="search"]::-webkit-search-cancel-button {
     @apply hidden;
@@ -252,10 +294,11 @@
   /* .no-default-hover-elevate/no-default-active-elevate is an escape hatch so consumers of
    * buttons/badges can remove the automatic brightness adjustment on interactions
    * and program their own. */
-  .no-default-hover-elevate {}
+  .no-default-hover-elevate {
+  }
 
-  .no-default-active-elevate {}
-
+  .no-default-active-elevate {
+  }
 
   /**
    * Toggleable backgrounds go behind the content. Hoverable/active goes on top.
