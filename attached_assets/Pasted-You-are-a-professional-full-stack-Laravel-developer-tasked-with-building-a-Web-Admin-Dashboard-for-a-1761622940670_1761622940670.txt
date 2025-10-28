@@ -1,0 +1,122 @@
+You are a professional full-stack Laravel developer tasked with building a Web Admin Dashboard for an Electronics Store as part of a certification assessment.
+
+The project consists of two main pages:
+
+🏠 Dashboard Page – Displays store insights and product summary.
+
+📦 Product Management Page – Provides CRUD functionality for managing electronic products.
+
+🎨 Design Vibe & Aesthetic:
+
+Clean, modern, and minimalist admin interface.
+
+Use Tailwind CSS (default in Laravel Breeze) for layout and styling.
+
+Rounded corners, subtle shadows, hover transitions.
+
+Responsive layout with sidebar navigation and dark mode toggle 🌙.
+
+Focus on clarity, readability, and UX flow.
+
+⚙️ Tech Stack
+
+Framework: Laravel 11 (latest stable version)
+Frontend: Blade Templates + Tailwind CSS + Alpine.js
+Backend: Laravel (PHP 8+)
+Database: SQLite (for ease of testing and deployment)
+Charts: Chart.js (for sales visualization on Dashboard)
+Environment: Local development with Laravel Sail or PHP built-in server
+
+🎯 Functional Requirements
+🏠 Dashboard Page
+
+Purpose: Show store summary and quick insights.
+
+Features:
+
+Display total number of products.
+
+Display product count per category (Laptop, Smartphone, TV, etc).
+
+Optional sales chart using dummy data (Chart.js).
+
+Show notifications (e.g. "5 products low in stock", "3 new items added this week").
+
+Quick navigation button to Product Management page.
+
+📦 Product Management Page
+
+Purpose: Perform CRUD operations on product data.
+
+Features:
+
+List all products in a responsive table:
+
+Columns: ID, Product Name, Category, Price, Stock, Status.
+
+Search and filter by name or category.
+
+Add Product:
+
+Form fields: name, category, price, stock, description, image upload.
+
+Edit Product:
+
+Update existing product details.
+
+Delete Product:
+
+With confirmation modal.
+
+Upload and preview product images (stored in /storage/products).
+
+Input validation (all required fields must be filled).
+
+Pagination for product list.
+
+Dark mode toggle 🌙.
+
+🧰 Non-Functional Requirements
+
+Responsive Design: Works on desktop, tablet, and mobile.
+
+Performance: Fast loading and optimized queries.
+
+Security: Use Laravel CSRF protection and validation rules.
+
+Clean Code: Follow MVC structure, use Laravel best practices.
+
+User Experience: Smooth transitions, clear navigation, consistent UI.
+
+Database Setup: SQLite file in /database/database.sqlite.
+
+🪄 Extra Features (Optional but Recommended)
+
+Toast notifications (e.g., Laravel Livewire or Alpine components).
+
+Export product list to CSV/PDF.
+
+Authentication (simple admin login via Laravel Breeze or Jetstream).
+
+Category seeder & dummy product data for demo.
+
+Reusable Blade components for form & table layouts.
+
+💡 Development Flow Suggestion:
+
+Initialize new Laravel project with Tailwind (laravel new webadmin-electro).
+
+Configure .env to use SQLite.
+
+Create migration & model for Product.
+
+Build Controller & Routes for Dashboard and Product pages.
+
+Use Blade templates for layout and partial components (header, sidebar, footer).
+
+Implement CRUD using Eloquent ORM.
+
+Add Chart.js integration and styling touches.
+
+Vibe:
+“Professional Laravel Admin Dashboard — clean, fast, responsive, and developer-friendly.”
