@@ -24,6 +24,7 @@ import type { Product } from "@shared/schema";
 import { categories } from "@shared/schema";
 import { ProductFormDialog } from "@/components/product-form-dialog";
 import { DeleteConfirmDialog } from "@/components/delete-confirm-dialog";
+import { formatMoney } from "@/lib/utils";
 
 export default function Products() {
   const [searchQuery, setSearchQuery] = useState("");
@@ -187,7 +188,7 @@ export default function Products() {
                         </TableCell>
                         <TableCell>{product.category}</TableCell>
                         <TableCell className="text-right font-mono">
-                          ${parseFloat(product.price).toFixed(2)}
+                          Rp {formatMoney(product.price)}
                         </TableCell>
                         <TableCell className="text-right">
                           <span

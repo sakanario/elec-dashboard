@@ -13,3 +13,11 @@ export function getChartColors() {
   }
   return colors;
 }
+
+
+export function formatMoney(value: string | number): string {
+  // pastikan input jadi string dan hapus karakter non-digit
+  const numericString = value.toString().replace(/\D/g, "");
+  // tambahkan titik setiap 3 digit dari belakang
+  return numericString.replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+}
